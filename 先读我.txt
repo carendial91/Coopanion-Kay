@@ -1,0 +1,31 @@
+小刻 v1.0.0 发布清单
+
+先解压外层 Kay-GitHub-v1.0.0.zip。内层 kay-ceobe.zip 保持原样。
+
+一、新建仓库　https://github.com/new
+Owner　选择你的 GitHub 账号
+Repository name　Coopanion-Kay
+Description　《明日方舟：终末地》小刻（凯俄柏）Coopanion 免费桌宠形象包｜25 套表情、25 个动作、23 个互动音效｜非官方非营利同人作品
+Visibility　Public
+README、.gitignore、License　均不自动添加，使用随包提供的 README 和使用声明。
+
+二、上传仓库文件
+把 01-Repository 里面的四个文件一起拖到仓库根目录。不要拖入整个外层文件夹。
+Commit message　发布小刻 Coopanion 形象包安装说明与图鉴
+提交到 main。若默认分支名称不同，使用实际默认分支。
+About → Topics　coopanion, desktop-pet, arknights-endfield, ceobe, fan-made
+Website 可留空。作者署名已写在 README，不必把原作官网或软件官网填成自己的项目主页。
+
+三、发布版本
+进入 Releases → Create a new release，首次发布时创建新标签。
+Tag　v1.0.0
+Target　main（或实际默认分支）
+Release title　小刻（凯俄柏）Coopanion 免费桌宠 v1.0.0
+Describe this release　复制 03-Publishing/Release.md 的全部内容
+附件　只上传 02-Release/kay-ceobe.zip
+Pre-release 不勾选，设为 Latest 正式版。确认附件上传完毕后发布。
+
+四、发布后检查
+打开 Releases 页面，在 Assets 中下载 kay-ceobe.zip。字节数应为 3,716,257，校验值见 SHA256.txt。
+打开 03-Publishing/Publish.html 输入账号，复制带正确链接的 B 站文案。也可在 Bilibili.txt 中手动将 OWNER 替换为 GitHub 用户名。
+03-Publishing 仅供自己使用，不要上传；外层整包也不要作为玩家附件。
